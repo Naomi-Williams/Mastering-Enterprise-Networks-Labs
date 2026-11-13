@@ -1,5 +1,11 @@
 # Setting Up a GNS3 Environment
 
+## Purpose
+
+## Results and Lessons Learned
+
 ## Tools & Environment
 
-## Results
+## Deliverables
+### GNS3 VM installed and running
+
