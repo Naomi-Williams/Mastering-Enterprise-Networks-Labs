@@ -9,4 +9,4 @@
 
 ## Deliverables
 ### GNS3 VM installed and running
-![GNS3 VM installed and running](./Setting-Up-a-GNS3-Environment/Images/Screenshot2026-08-28144304.png)
+![GNS3 VM installed and running](./Images/Screenshot2026-08-28144304.png)
