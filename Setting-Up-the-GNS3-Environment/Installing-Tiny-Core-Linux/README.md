@@ -11,5 +11,5 @@
 
   
 ## Deliverables
-![Installng Tiny Core Linux](./Images/Installing-Tiny-Core-Linux.png)
+![Installng Tiny Core Linux](./Images/TinyCore_Linux.png)
 
