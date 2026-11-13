@@ -1,5 +1,12 @@
 # Installing an OpenWRT Router in GNS3
 
-## Tools & Environment
+## Purpose
 
-## Results
+## Results and Lesson Learned
+
+## Tools & Environment
+- OpenWRT Router Appliance
+
+## Deliverables
+### Added OpenWRT Router in GNS3 
+![OpenWRT Router in GNS3](./Images/OpenWRT_Appliance.png)
