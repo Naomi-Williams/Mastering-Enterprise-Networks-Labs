@@ -9,4 +9,4 @@
 
 ## Deliverables
 ### Added OpenWRT Router in GNS3 
-![OpenWRT Router in GNS3](./Images/OpenWRT_Appliance.png)
+![OpenWRT Router in GNS3](./Images/OpenWRT_Router.png)
