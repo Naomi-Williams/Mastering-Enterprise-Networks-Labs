@@ -13,4 +13,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 
 ## Attacking an Enterprise Network
 
+### Progress Report
+This repository is still in the process of being completed and updated with information. Thank you for patience and understanding!
+
 
