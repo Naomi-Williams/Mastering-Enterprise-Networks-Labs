@@ -6,10 +6,41 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 ## Tools & Environment
 
 ## Setting Up the GNS3 Environments
+- [Setting Up a GNS3 Environment](./Setting-Up-the-GNS3-Environment/Setting-Up-a-GNS3-Environment)
+- [Installing an OpenWRT Router in GNS3](./Setting-Up-the-GNS3-Environment/Installing-an-OpenWRT-Router-in-GNS3)
+- [Adding a MikroTik Appliance in GNS3](./Setting-Up-the-GNS3-Environment/Adding-a-MikroTik-Appliance-in-GNS3)
+- [Adding a Virtual Machine to GNS3](./Setting-Up-the-GNS3-Environment/Adding-a-Virtual-Machine-to-GNS3)
+- [Installing Tiny Core Linux](./Setting-Up-the-GNS3-Environment/Installing-Tiny-Core-Linux)
+- [Create a Windows 11 Desktop](./Setting-Up-the-GNS3-Environment/Create-a-Windows-11-Desktop)
+- [Create a Windows Server](./Setting-Up-the-GNS3-Environment/Create-a-Windows-Server)
+- [Create an Ubuntu Desktop](./Setting-Up-the-GNS3-Environment/Create-an-Ubuntu-Desktop)
+- [Create a Linux Server](./Setting-Up-the-GNS3-Environment/Create-a-Linux-Server)
+- [Create a Kali Linux VM](./Setting-Up-the-GNS3-Environment/Create-a-Kali-Linux-VM)
+- [Create a pfSense Firewall VM](./Setting-Up-the-GNS3-Environment/Create-a-pfSense-Firewall-VM)
+- [Create a Vulnerable Desktop VM](./Setting-Up-the-GNS3-Environment/Create-a-Vulnerable-Desktop-VM)
+- [Build a Simple LAN with DHCP running on Tiny Core Linux](./Setting-Up-the-GNS3-Environment/Build-a-Simple-LAN-with-DHCP-running-on-Tiny-Core-Linux)
 
 ## Building an Enterprise Network
-
+- [My First Network](./Building-an/Enterprise-Network/My-First-Network)
+- [Introduction to Routers](./Building-an/Enterprise-Network/Introduction-to-Routers)
+- [Hubs and Switches](./Building-an/Enterprise-Network/Hubs-and-Switches)
+- [IPv4 Addressing](./Building-an/Enterprise-Network/IPv4-Addressing)
+- [Dynamic Host Configuration Protocol - Linux](./Building-an/Enterprise-Network/Dynamic-Host-Configuration-Protocol-Linux)
+- [Dynamic Host Configuration Protocol - Windows](./Building-an/Enterprise-Network/Dynamic-Host-Configuration-Protocol-Windows)
+- [Dynamic Host Configuration Protocol - MikroTik CHR](./Building-an/Enterprise-Network/Dynamic-Host-Configuration-Protocol-MikroTik-CHR)
+- [Dynamic Host Configuration Protocol - MikroTik DHCP-Relay](./Building-an/Enterprise-Network/Dynamic-Host-Configuration-Protocol-MikroTik-DHCP-Relay)
+- [Static Networking - Part 1](./Building-an/Enterprise-Network/Static-Networking-Part1)
+- [Domain Name System Part 1 - Authoritative](./Building-an/Enterprise-Network/Domain-Name-System-Part1-Authoritative)
+- [Domain Name System Part 2 - Forwarding](./Building-an/Enterprise-Network/Domain-Name-System-Part2-Forwarding)
+- [Domain Name System Part 3 - Dynamic](./Building-an/Enterprise-Network/Domain-Name-System-Part3-Dynamic)
+- [Static Networking - Part 2](./Building-an/Enterprise-Network/Static-Networking-Part2)
+- [Dynamic Networking - RIPv2](./Building-an-Enterprise-Network/Dynamic-Networking-RIPv2)
+- [Dynamic Networking - Open Shortest Port Forward (OSPF)](./Building-an-Enterprise-Network/Dynamic-Networking-OSPF)
+- [Dynamic Networking - Border Gateway Protocol (BGP)](./Building-an-Enterprise-Network/Dynamic-Networking-BGP)
+- [IPv6 Addressing](./Building-an-Enterprise-Network/IPv6-Addressing)
+  
 ## Defending an Enterprise Network
+
 
 ## Attacking an Enterprise Network
 
