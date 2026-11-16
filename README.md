@@ -40,8 +40,19 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [IPv6 Addressing](./Building-an-Enterprise-Network/IPv6-Addressing)
   
 ## Defending an Enterprise Network
-
-
+- [Network Hardening - pfSense Internet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Internet)
+- [Network Hardening - pfSense Intranet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Intranet)
+- [Network Hardening - Network Segmentation and Isolation](./Defending-an-Enterprise-Network/Network-Hardening-Network-Segmentation-and-Isolation)
+- [Network Hardening - OSPF Encrypted Authentication](./Defending-an-Enterprise-Network/Network-Hardening-OSPF-Encrypted-Authentication)
+- [Network Mapping - Zenmap Basics](./Defending-an-Enterprise-Network/Network-Mapping-Zenmap-Basics)
+- [Network Monitoring - Honeypots](./Defending-an-Enterprise-Network/Network-Monitoring-Honeypots)
+- [Network Monitoring - Snort Network IDS/IPS](./Defending-an-Enterprise-Network/Network-Monitoring-Snort-Network-IDS-IPS)
+- [System Hardening - Introduction to Linux User and Group Management](./Defending-an-Enterprise-Network/System-Hardening-Introduction-to-Linux-User-and-Group-Management)
+- [System Hardening - SSH Public Key Authentication with Linux](./Defending-an-Enterprise-Network/System-Hardening-SSH-Public-Key-Auth-with-Linux)
+- [System Hardening - Tripwire HIDS](./Defending-an-Enterprise-Network/System-Hardening-Tripwire-HIDS)
+- [System Hardening - Windows Firewall](./Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall)
+- [Introduction to Wazuh](./Defeending-an-Enterprise-Network/Introduction-to-Wazuh)
+  
 ## Attacking an Enterprise Network
 
 ### Progress Report
