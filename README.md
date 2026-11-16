@@ -54,7 +54,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [Introduction to Wazuh](./Defending-an-Enterprise-Network/Introduction-to-Wazuh)
   
 ## Attacking an Enterprise Network
-- [Build the Baseline Environment (Eagle Net)](./Attacking-an-Enterprise-Network/Build-the-Baseline-Environment-(Eagle Net))
+- [Build the Baseline Environment (Eagle Net)](Attacking-an-Enterprise-Network/Build-the-Baseline-Environment-(EagleNet))
 - [Scanning and Enumeration - Nmap Basics](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Nmap-Basics)
 - [Scanning and Enumeration - Banner Grabbing](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Banner-Grabbing)
 - [Scanning and Enumeration - Vulnerability Scanning (Nessus)](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Vulnerability-Scanning-(Nessus))
