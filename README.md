@@ -35,7 +35,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [Domain Name System Part 3 - Dynamic](./Building-an-Enterprise-Network/Domain-Name-System-Part3-Dynamic)
 - [Static Networking - Part 2](./Building-an-Enterprise-Network/Static-Networking-Part2)
 - [Dynamic Networking - RIPv2](./Building-an-Enterprise-Network/Dynamic-Networking-RIPv2)
-- [Dynamic Networking - Open Shortest Path Forward (OSPF)](./Building-an-Enterprise-Network/Dynamic-Networking-OSPF)
+- [Dynamic Networking - Open Shortest Path Forward (OSPF)](./Building-an-Enterprise-Network/Dynamic-Neworking-OSPF)
 - [Dynamic Networking - Border Gateway Protocol (BGP)](./Building-an-Enterprise-Network/Dynamic-Networking-BGP)
 - [IPv6 Addressing](./Building-an-Enterprise-Network/IPv6-Addressing)
   
