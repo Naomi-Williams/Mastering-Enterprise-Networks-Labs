@@ -47,7 +47,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [Network Mapping - Zenmap Basics](./Defending-an-Enterprise-Network/Network-Mapping-Zenmap-Basics)
 - [Network Monitoring - Honeypots](./Defending-an-Enterprise-Network/Network-Monitoring-Honeypots)
 - [Network Monitoring - Snort Network IDS/IPS](./Defending-an-Enterprise-Network/Network-Monitoring-Snort-Nework-IDS-IPS)
-- [System Hardening - Introduction to Linux User and Group Management](./Defending-an-Enterprise-Network/System-Hardening-Introduction-to-Linux-User-and-Group-Management)
+- [System Hardening - Introduction to Linux User and Group Management](Defending-an-Enterprise-Network/System-Hardening-Introduction-to-Linux-User-and-Group-Mangement)
 - [System Hardening - SSH Public Key Authentication with Linux](./Defending-an-Enterprise-Network/System-Hardening-SSH-Public-Key-Auth-with-Linux)
 - [System Hardening - Tripwire HIDS](./Defending-an-Enterprise-Network/System-Hardening-Tripwire-HIDS)
 - [System Hardening - Windows Firewall](./Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall)
