@@ -54,6 +54,17 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [Introduction to Wazuh](./Defending-an-Enterprise-Network/Introduction-to-Wazuh)
   
 ## Attacking an Enterprise Network
+- [Build the Baseline Environment (Eagle Net)](./Attacking-an-Enterprise-Network/Build-the-Baseline-Environment-(EagleNet))
+- [Scanning and Enumeration - Nmap Basics](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Nmap-Basics)
+- [Scanning and Enumeration - Banner Grabbing](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Banner-Grabbing)
+- [Scanning and Enumeration - Vulnerability Scanning (Nessus)](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Vulnerability-Scanning-(Nessus))
+- [Scanning and Enumeration - Sniffing Basics](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Sniffing-Basics)
+- [Gaining Access - Password Cracking](./Attacking-an-Enterprise-Network/Gaining-Access-Password-Cracking)
+- [Gaining Access - SQL Injection](./Attacking-an-Enterprise-Network/Gaining-Access-SQL-Injection)
+- [Metasploit Console Meterpreter](./Attacking-an-Enterprise-Network/Metasploit-Console-Meterpreter)
+- [Man in the Middle (MITM) - Switch Hacking](./Attacking-an-Enterprise-Network/Man-in-the-Middle-(MITM)-Switch-Hacking)
+- [Covering Tracks - Hiding Programs and Files](./Attacking-an-Enterprise-Network/Covering-Tracks-Hiding-Programs-and-Files)
+- [Maintaining Access - Backdoors](./Attacking-an-Enterprise-Network/Maintaining-Access-Backdoors)
 
 ### Progress Report
 This repository is still in the process of being completed and updated with information. Thank you for patience and understanding!
