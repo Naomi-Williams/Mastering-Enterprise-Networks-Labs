@@ -51,7 +51,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [System Hardening - SSH Public Key Authentication with Linux](./Defending-an-Enterprise-Network/System-Hardening-SSH-Public-Key-Auth-with-Linux)
 - [System Hardening - Tripwire HIDS](./Defending-an-Enterprise-Network/System-Hardening-Tripwire-HIDS)
 - [System Hardening - Windows Firewall](./Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall)
-- [Introduction to Wazuh](./Defeending-an-Enterprise-Network/Introduction-to-Wazuh)
+- [Introduction to Wazuh](./Defending-an-Enterprise-Network/Introduction-to-Wazuh)
   
 ## Attacking an Enterprise Network
 
