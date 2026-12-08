@@ -6,7 +6,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 ## Tools & Environment
 - **VirtualBox**
 - **GNS3 VM**
-- 
+- **GNS3 Environment**
 
 ## Setting Up the GNS3 Environments
 - [Setting Up a GNS3 Environment](./Setting-Up-the-GNS3-Environment/Setting-Up-a-GNS3-Environment)
