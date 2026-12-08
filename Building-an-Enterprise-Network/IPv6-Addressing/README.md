@@ -19,5 +19,7 @@ The lessons I learned during this lab was how IPv6 addresses are assigned to dev
 
 ## Deliverables
 ![IPv6 Addressing Images](./Images/NWilliams_IPv6-Worksheet.pdf)
+
 ![IPv6 Addressing Images](./Images/MEN_LAB_17_Figure1.png)
+
 ![IPv6 Addressing Images](./Images/MEN_LAB_17_Figure1-2.png)
