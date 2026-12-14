@@ -1,13 +1,17 @@
 # Setting Up a GNS3 Environment
 ## Purpose
-The purpose of this lab is to set up the GNS3 environment so that we have a space to learn about how to build my own network. Another purpose of the lab is to learn about how to download, install, and run them inside of VirtualBox. Also, the purpose of this lab is to ensure that the GNS3 environment is set up so that I can complete the other labs that are coming up in other parts.
+The purpose of this lab was to prepare for the upcoming labs in part 2, 3, and 4 where multiple enterprise networks will be built, defended or attacked. This lab also ensure that the workspace is prepared for the addition of appliances and VMs into the GNS3 environment. Also, this lab ensures that any errors that might come up when setting up the environment is fixed before moving on to later labs. 
 
 ## Results and Lessons Learned
-The lesson that I learned during this lab was that gns3 environment and the gns3 VM needs to be the same version in order for it to work. Something that worked well for me is that I was able to download and run VirtualBox. Another thing that worked well was that I was able to install gns3 environment. Another thing that worked well was that I was able to install and run the GNS3 VM (Figure 1).
+The result of this lab includes being able to install/configure the GNS3 VM, GNS3 environment, and VirtualBox for later labs (Figure 1). The lesson that I learned during the lab was that it's important to have the same version of the GNS3 VM and the environment because if I didn't it would connect to each other. Another lesson that I learned is that it's important to pay attention to instructions on setup because it can cause you unnecessary time of having to troubleshoot. 
 
-## Tools & Environment
+## Materials
 - **GNS3 VM**
-
+- **GNS3 Environment**
+- **VirtualBox**
+  
 ## Deliverables
-### GNS3 VM installed and running
+
+### (Figure 1) GNS3 VM installed and running
+
 ![GNS3 VM installed and running](./Images/GNS3_VM.png)
