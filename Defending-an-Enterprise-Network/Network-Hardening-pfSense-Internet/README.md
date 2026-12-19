@@ -1,5 +1,11 @@
 # Network Hardening - pfSense Internet
 
-## Tools & Environments
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
