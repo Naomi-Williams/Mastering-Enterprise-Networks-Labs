@@ -1,5 +1,5 @@
 # Mastering-Enterprise-Networks-Labs
-Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an Enterprise Networks, Defending an Enterprise Networks, and Attacking an Enterprise Network
+Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building Enterprise Networks, Defending Enterprise Networks, and Attacking Enterprise Network
 
 ## Overview
 Configured virtual machines, network appliances, and isolated lab environments using GNS3, 
