@@ -2,11 +2,23 @@
 Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an Enterprise Networks, Defending an Enterprise Networks, and Attacking an Enterprise Network
 
 ## Overview
+Configured virtual machines, network appliances, and isolated lab environments using GNS3, 
+Linux, Windows Server, and MikroTik CHR. Designed and configured enterprise networks suing VLANS, LAN segmentation, DHCP, DNS, static routing, and dynamic routing protocols including RIPv2, OSPF, and BGP. Explored network defense techniques involving firewall configuration, system hardening, access controls, network segmentation, and security monitoring technologies. Performed controlled offensive security exercises involving reconnaissance, network scanning, packet analysis, vulnerability assessment, and penetration testing using Nmap, Nessus, and Metasploit.  
 
 ## Tools & Environment
 - **VirtualBox**
 - **GNS3 VM**
 - **GNS3 Environment**
+- **OpenWRT Router**
+- **MikroTik Appliance**
+- **Kali Linux**
+- **Ubuntu Server**
+- **Windows Server**
+- **Ubuntu Desktop**
+- **Windows 11 Deskop**
+- **Tiny Core Linux**
+- **pfSense Firewall**
+- **Metaspoloitable 2 & 3**
 
 ## Setting Up the GNS3 Environments
 - [Setting Up a GNS3 Environment](./Setting-Up-the-GNS3-Environment/Setting-Up-a-GNS3-Environment)
@@ -42,7 +54,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [Dynamic Networking - Border Gateway Protocol (BGP)](./Building-an-Enterprise-Network/Dynamic-Networking-BGP)
 - [IPv6 Addressing](./Building-an-Enterprise-Network/IPv6-Addressing)
   
-## Defending an Enterprise Network
+## Defending an Enterprise Network (IN PROGRESS)
 - [Network Hardening - pfSense Internet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Internet)
 - [Network Hardening - pfSense Intranet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Intranet)
 - [Network Hardening - Network Segmentation and Isolation](./Defending-an-Enterprise-Network/Network-Hardening-Network-Segmentation-and-Isolation)
@@ -56,7 +68,7 @@ Mastering Enterprise Networks Labs: Setting Up the GNS3 Environment, Building an
 - [System Hardening - Windows Firewall](./Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall)
 - [Introduction to Wazuh](./Defending-an-Enterprise-Network/Introduction-to-Wazuh)
   
-## Attacking an Enterprise Network
+## Attacking an Enterprise Network - (IN PROGRESS)
 - [Build the Baseline Environment (Eagle Net)](Attacking-an-Enterprise-Network/Build-the-Baseline-Environment-(EagleNet))
 - [Scanning and Enumeration - Nmap Basics](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Nmap-Basics)
 - [Scanning and Enumeration - Banner Grabbing](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Banner-Grabbing)
