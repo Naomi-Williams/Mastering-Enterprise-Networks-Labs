@@ -1,5 +1,11 @@
 # Introduction to Wazuh
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
