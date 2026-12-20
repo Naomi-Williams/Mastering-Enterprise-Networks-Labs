@@ -1,6 +1,11 @@
 # Network Monitoring - Snort Network IDS/IPS
 
-## Tools & Environment 
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
-
