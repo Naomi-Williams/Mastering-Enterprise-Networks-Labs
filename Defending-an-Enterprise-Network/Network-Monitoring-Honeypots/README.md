@@ -1,5 +1,11 @@
 # Network Monitoring - Honeypots 
 
-## Tools & Environments
+## Purpose
 
-## Deliverable
+## Materials
+
+## Results
+
+## Lessons Learned
+
+## Deliverables
