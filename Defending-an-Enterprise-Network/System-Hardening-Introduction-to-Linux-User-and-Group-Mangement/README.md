@@ -1,5 +1,11 @@
 # System Hardening - Introduction to Linux User and Group Management
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
