@@ -1,5 +1,11 @@
 # Scanning and Enumeration - Banner Grabbing
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
