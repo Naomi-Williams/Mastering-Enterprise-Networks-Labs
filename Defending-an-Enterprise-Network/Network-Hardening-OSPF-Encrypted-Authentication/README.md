@@ -1,5 +1,11 @@
 # Network Hardening - OSPF Encrypted Authentication
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
