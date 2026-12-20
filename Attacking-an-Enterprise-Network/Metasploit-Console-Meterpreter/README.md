@@ -1,5 +1,11 @@
 # Metasploit Console Meterpreter
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
