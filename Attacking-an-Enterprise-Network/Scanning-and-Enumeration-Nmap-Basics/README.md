@@ -1,5 +1,11 @@
 # Scanning and Enumeration - Nmap Basics
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
