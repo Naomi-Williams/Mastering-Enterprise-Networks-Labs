@@ -35,7 +35,7 @@ Linux, Windows Server, and MikroTik CHR. Designed and configured enterprise netw
 - [Create a Vulnerable Desktop VM](./Setting-Up-the-GNS3-Environment/Create-a-Vulnerable-Desktop-VM)
 - [Build a Simple LAN with DHCP running on Tiny Core Linux](./Setting-Up-the-GNS3-Environment/Build-a-Simple-LAN-with-DHCP-running-on-Tiny-Core-Linux)
 
-## Building an Enterprise Network
+## Building Enterprise Networks
 - [My First Network](./Building-an-Enterprise-Network/My-First-Network)
 - [Introduction to Routers](./Building-an-Enterprise-Network/Introduction-to-Routers)
 - [Hubs and Switches](./Building-an-Enterprise-Network/Hubs-and-Switches)
@@ -54,7 +54,7 @@ Linux, Windows Server, and MikroTik CHR. Designed and configured enterprise netw
 - [Dynamic Networking - Border Gateway Protocol (BGP)](./Building-an-Enterprise-Network/Dynamic-Networking-BGP)
 - [IPv6 Addressing](./Building-an-Enterprise-Network/IPv6-Addressing)
   
-## Defending an Enterprise Network (IN PROGRESS)
+## Defending Enterprise Networks (IN PROGRESS)
 - [Network Hardening - pfSense Internet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Internet)
 - [Network Hardening - pfSense Intranet](./Defending-an-Enterprise-Network/Network-Hardening-pfSense-Intranet)
 - [Network Hardening - Network Segmentation and Isolation](./Defending-an-Enterprise-Network/Network-Hardening-Network-Segmentation-and-Isolation)
@@ -68,7 +68,7 @@ Linux, Windows Server, and MikroTik CHR. Designed and configured enterprise netw
 - [System Hardening - Windows Firewall](./Defending-an-Enterprise-Network/System-Hardening-Windows-Firewall)
 - [Introduction to Wazuh](./Defending-an-Enterprise-Network/Introduction-to-Wazuh)
   
-## Attacking an Enterprise Network - (IN PROGRESS)
+## Attacking Enterprise Networks - (IN PROGRESS)
 - [Build the Baseline Environment (Eagle Net)](Attacking-an-Enterprise-Network/Build-the-Baseline-Environment-(EagleNet))
 - [Scanning and Enumeration - Nmap Basics](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Nmap-Basics)
 - [Scanning and Enumeration - Banner Grabbing](./Attacking-an-Enterprise-Network/Scanning-and-Enumeration-Banner-Grabbing)
