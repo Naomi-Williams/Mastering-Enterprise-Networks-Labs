@@ -1,5 +1,11 @@
 # Gaining Access - Password Cracking
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
