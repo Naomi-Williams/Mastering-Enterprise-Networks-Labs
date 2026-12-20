@@ -1,5 +1,11 @@
 # Network Hardening Network Segmentation and Isolation
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
