@@ -1,5 +1,11 @@
 # System Hardening - Tripwire HIDS 
 
-## Tools & Environment 
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
