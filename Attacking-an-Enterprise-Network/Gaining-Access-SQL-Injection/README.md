@@ -1,5 +1,11 @@
 # Gaining Access - SQL Injection
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
