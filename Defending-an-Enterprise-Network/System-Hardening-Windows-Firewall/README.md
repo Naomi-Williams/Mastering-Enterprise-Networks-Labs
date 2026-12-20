@@ -1,5 +1,17 @@
 # System Hardening - Windows Firewall
 
-## Tools & Environment 
+## Purpose
+
+## Materials
+- Windows Server (Firewall)
+- Windows 11 Deskop
+- Windows 11 Client
+- MikroTik
+- Linux Server (Web Server)
+
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
