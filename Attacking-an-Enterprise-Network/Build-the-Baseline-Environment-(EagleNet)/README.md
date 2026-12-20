@@ -1,5 +1,11 @@
 # Build the Baseline Environment (Eagle Net)
 
-## Tools & Environment
+## Purpose
+
+## Materials
+
+## Results
+
+## Lessons Learned
 
 ## Deliverables
