@@ -43,7 +43,7 @@ This lab provided me with hands-on experience with centralized firewall manageme
 ![GNS3 Network Topology](./Images/GNS3_Network_Topology.png)
 
 ### (Figure 2) - Router Configurations
-![Router Configurations](./Images/Router_Configurations.png)
+![Router Configurations](./Images/Router_Configuration.png)
 
 ### (Figure 3) - Inbound and Outbound Firewall Rules for GPO (EagleOU)
 ![Firewall Rules in GPO](./Images/Firewall_Rules_GPO.png)
